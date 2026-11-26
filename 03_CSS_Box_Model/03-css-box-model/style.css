@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+}
+
+.outer1 {
+    height: 200px;
+    background-color: blue;
+    margin-bottom: 20px;
+    /* padding-top: 1px; */
+    border-top: 1px solid transparent;
+}
+
+.outer2 {
+    height: 200px;
+    background-color: green;
+    margin-top: 50px;
+}
+
+.inner1 {
+    height: 100px;
+    background-color: red;
+/*    padding: 30px 20px 15px; */
+    width: 80%;
+    /* margin-left: 20px; */
+    /* margin-top: 14px; */
+    margin: 14px auto 0;
+}
