@@ -1,0 +1,32 @@
+h1 {
+    color: rgb(64, 10, 190); font-size: 64px
+}
+
+h2 {
+    color: rgb(2, 76, 43)
+}
+
+table, th, td {
+    border: 5px solid rgb(171, 167, 119);
+    border-collapse: collapse;
+}
+
+img {
+    align-items: center;
+    width : 640px; 
+    height : 480px;
+    border:3px solid black;
+    border-radius : 30%;
+}
+#asian {
+    border-color: crimson;
+}
+
+#africian {
+    border-color: orangered;
+
+}
+
+Mammuthus{
+    border-color: green;
+}
