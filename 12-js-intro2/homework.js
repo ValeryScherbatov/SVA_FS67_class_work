@@ -16,14 +16,40 @@ function bubbleSort(arr) {
                 arr[j] = arr[j + 1];
                 arr[j + 1] = max_val;
             } else {
-                console.log("Already in order, keep as-is");
+                console.log("Already sorted min to max, keep as-is");
             }
         }
     }
     return arr;
 }
-        
 
+function sortArr(arr){
+    let min_val=NaN;
+    for(let i=0; i<arr.length; i++){
+        for(let j=0; j<arr.length; j++)
+           if(arr[i] < arr[j]){
+              min_val = arr[i];
+              arr[i]= arr[j];
+              arr[j] = min_val;
+           }
+    }
+}
+
+function selectionSort(arr) {
+    let min_val = NaN;
+    for (let i = 0; i < arr.length; i++) {
+        min_val = i; // Assume the current index holds the minimum value
+
+        for (let j = i + 1; j < arr.length; j++) {
+            if (arr[j] < arr[min_val]) {
+                min_val = j; // Update the index of the new minimum
+            }
+        }
+        let temp = arr[i];
+        arr[i] = arr[min_val];
+        arr[min_val] = temp;
+    }
+}
 
 function printArray(arr) {
     console.log('==========');
