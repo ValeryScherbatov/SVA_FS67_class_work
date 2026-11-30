@@ -15,8 +15,6 @@ function bubbleSort(arr) {
                 max_val = arr[j];
                 arr[j] = arr[j + 1];
                 arr[j + 1] = max_val;
-            } else {
-                console.log("Already sorted min to max, keep as-is");
             }
         }
     }
