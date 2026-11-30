@@ -37,12 +37,12 @@ function sortArr(arr){
 
 function selectionSort(arr) {
     let min_val = NaN;
-    for (let i = 0; i < arr.length; i++) {
+    for (let i = 0; i < arr.length-1; i++) {
         min_val = i; // Assume the current index holds the minimum value
 
         for (let j = i + 1; j < arr.length; j++) {
             if (arr[j] < arr[min_val]) {
-                min_val = j; // Update the index of the new minimum
+                min_val = arr[j]; // Update the index of the new minimum
             }
         }
         let temp = arr[i];
