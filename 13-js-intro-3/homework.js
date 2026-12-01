@@ -27,8 +27,10 @@ const search = (arr, value) => {
 }
 
 const primes = [2, 3, 5, 7, 11, 13, 17, 19];
+console.log("primes array");
 printArray(primes); // 2, 3, 5, 7, 11, 13, 17, 19
 console.log("=================");
+console.log("reverse primes array");
 const reverseArr = reverseArray(primes);
 printArray(reverseArr); // 19, 17, 13, 11, 7, 5, 3, 2
 console.log("=================");
