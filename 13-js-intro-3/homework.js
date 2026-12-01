@@ -1,0 +1,41 @@
+const printArray = arr => {
+    // TODO Task 1
+    for (let i = 0; i < arr.length; i++){
+        console.log(`index ${i}: ${arr[i]}`);
+    }
+}
+
+const reverseArray = arr => {
+    // TODO Task 2
+    const inverseArr = [];
+    let j = 0;
+    for (let i = arr.length - 1; i >= 0; i--) {
+        inverseArr[j] = arr[i];
+        j++;
+    }
+    return inverseArr;
+}
+
+const search = (arr, value) => {
+    // TODO Task 3. Return index of value, or -1 if not found
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === value) {
+            return i;
+        }
+    }
+    return -1;
+}
+
+const primes = [2, 3, 5, 7, 11, 13, 17, 19];
+printArray(primes); // 2, 3, 5, 7, 11, 13, 17, 19
+console.log("=================");
+const reverseArr = reverseArray(primes);
+printArray(reverseArr); // 19, 17, 13, 11, 7, 5, 3, 2
+console.log("=================");
+console.log("Search Results for existed value in origin primes");
+console.log('index',search(primes, 13)); // 5
+console.log("Search Results for existed valuein reverse primes");
+console.log('index',search(reverseArr, 13)); //2
+console.log("Search Results for not existed value");
+index = search(primes, 10);
+console.log('index',index); // -1

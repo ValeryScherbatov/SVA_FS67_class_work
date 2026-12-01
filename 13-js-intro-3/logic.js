@@ -1,22 +1,19 @@
 let a = true;
 let b = false;
 let res = a || b;
-console.log(res); //true
+console.log(res);
 res = a && b;
-console.log(res); //false
+console.log(res);
 console.log('==========');
-
-a = 'john';
-//let nickName = a ? a: 'Anonymous';
-let nickName = a || 'Ananimous'
+a = 'John';
+// let nickName = a ? a : 'Anonymous';
+let nickName = a || 'Anonymous';
 console.log(nickName);
 console.log('==========');
-
 greeting();
-// setting default falue in case if function fill not get the falue
-function greeting(name = 'Anonymous'){
-    //name = name || "Ananymous";
-    //name = name ?? "Ananymous";
 
+function greeting(name = 'Anonymous'){
+    // name = name || 'Anonymous';
+    // name = name ?? 'Anonymous';
     console.log(`Hello ${name}`);
 }
