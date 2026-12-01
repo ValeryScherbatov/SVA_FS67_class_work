@@ -34,7 +34,7 @@ printArray(reverseArr); // 19, 17, 13, 11, 7, 5, 3, 2
 console.log("=================");
 console.log("Search Results for existed value in origin primes");
 console.log('index',search(primes, 13)); // 5
-console.log("Search Results for existed valuein reverse primes");
+console.log("Search Results for existed value in reverse primes");
 console.log('index',search(reverseArr, 13)); //2
 console.log("Search Results for not existed value");
 index = search(primes, 10);
