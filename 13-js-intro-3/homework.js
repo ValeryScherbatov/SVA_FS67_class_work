@@ -1,34 +1,25 @@
 const printArray = arr => {
     // TODO Task 1
     let temp = '';
-    for (let i = 0; i < arr.length; i++){
+    for (let i = 0; i < arr.length; i++) {
         temp += arr[i];
-        if(i < arr.length - 1){
+        if (i < arr.length - 1) {
             temp += ', ';
         }
     }
     console.log(temp);
-}
-
-// const reverseArray = arr => {
-//     // TODO Task 2
-//     const inverseArr = [];
-//      j = 0;
-//     for (let i = arr.length - 1; i >= 0; i--) {
-//         inverseArr[j] = arr[i];
-//         j++;
-//     }
-//     return inverseArr;
-// }
+};
 
 function reverseArray(array) {
-    for (let i = 0; i < array.length / 2; i++) {
-        let right = array.length - 1 - i;
-        let temp = array[i];
-        array[i] = array[right];
-        array[right] = temp;
+    // TODO Task 2
+    const copy = [...array];
+    for (let i = 0; i < copy.length / 2; i++) {
+        let right = copy.length - 1 - i;
+        let temp = copy[i];
+        copy[i] = copy[right];
+        copy[right] = temp;
     }
-    return array;
+    return copy;
 }
 
 const search = (arr, value) => {
@@ -39,20 +30,24 @@ const search = (arr, value) => {
         }
     }
     return -1;
-}
+};
 
 const primes = [2, 3, 5, 7, 11, 13, 17, 19];
 console.log("primes array");
-printArray(primes); // 2, 3, 5, 7, 11, 13, 17, 19
+printArray(primes);
 console.log("=================");
-console.log("reverse primes array");
+
 const reverseArr = reverseArray(primes);
-printArray(reverseArr); // 19, 17, 13, 11, 7, 5, 3, 2
+console.log("reverse primes array");
+printArray(reverseArr);
 console.log("=================");
+
 console.log("Search Results for existed value in origin primes");
-console.log('index',search(primes, 13)); // 5
+console.log('index', search(primes, 13));
+
 console.log("Search Results for existed value in reverse primes");
-console.log('index',search(reverseArr, 13)); //2
+console.log('index', search(reverseArr, 13));
+
 console.log("Search Results for not existed value");
-index = search(primes, 10);
-console.log('index',index); // -1
+const index = search(primes, 10);
+console.log('index', index);
