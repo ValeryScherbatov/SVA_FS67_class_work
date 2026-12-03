@@ -1,8 +1,13 @@
 const printArray = arr => {
     // TODO Task 1
+    let temp = '';
     for (let i = 0; i < arr.length; i++){
-        console.log(`index ${i}: ${arr[i]}`);
+        temp += arr[i];
+        if(i < arr.length - 1){
+            temp += ', ';
+        }
     }
+    console.log(temp);
 }
 
 // const reverseArray = arr => {
@@ -16,15 +21,12 @@ const printArray = arr => {
 //     return inverseArr;
 // }
 
-function reverseArray(array){
-     // TODO Task 2
-    let left =0;
-    for(i =  0; i <= array.length - 1; i++){
+function reverseArray(array) {
+    for (let i = 0; i < array.length / 2; i++) {
         let right = array.length - 1 - i;
-        let temp = right;
-        right = left;
-        left = temp;
-        array = array[left];
+        let temp = array[i];
+        array[i] = array[right];
+        array[right] = temp;
     }
     return array;
 }
