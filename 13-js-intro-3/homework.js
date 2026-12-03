@@ -5,15 +5,28 @@ const printArray = arr => {
     }
 }
 
-const reverseArray = arr => {
-    // TODO Task 2
-    const inverseArr = [];
-    let j = 0;
-    for (let i = arr.length - 1; i >= 0; i--) {
-        inverseArr[j] = arr[i];
-        j++;
+// const reverseArray = arr => {
+//     // TODO Task 2
+//     const inverseArr = [];
+//      j = 0;
+//     for (let i = arr.length - 1; i >= 0; i--) {
+//         inverseArr[j] = arr[i];
+//         j++;
+//     }
+//     return inverseArr;
+// }
+
+function reverseArray(array){
+     // TODO Task 2
+    let left =0;
+    for(i =  0; i <= array.length - 1; i++){
+        let right = array.length - 1 - i;
+        let temp = right;
+        right = left;
+        left = temp;
+        array = array[left];
     }
-    return inverseArr;
+    return array;
 }
 
 const search = (arr, value) => {
