@@ -104,15 +104,21 @@ function formatStatistic(statistic) {
    - format the statistics into a string
    - Show the result in the console with alert
 */
-function runSportloto(){
-    let sportLotoNumbers = getSportLotoNumbers(count, min, max);
+function runSportloto() {
+    const sportLotoNumbers = getSportLotoNumbers(count, min, max);
     const statistic = Statistic(sportLotoNumbers);
+    
     const formattedMapStatistics = formatStatisticMap(statistic);
     const formattedStatistics = formatStatistic(statistic);
-    const resultMessage = `Sportloto numbers: ${sportLotoNumbers.join(', ')}\n\nStatistics:\n${formattedStatistics}`;
-    const resultMessageMap = `Sportloto numbers: ${sportLotoNumbers.join(', ')}\n\nStatistics:\n${formattedMapStatistics}`;
-    console.log(formattedStatistics);
-    console.log(formattedMapStatistics);
+    
+    const numbersList = sportLotoNumbers.join(', ');
+    
+    const resultMessage = `\nSportloto numbers:\n${numbersList}\n\nStatistics:\n${formattedStatistics}`;
+    const resultMessageMap = `\nSportloto numbers:\n${numbersList}\n\nStatistics:\n${formattedMapStatistics}`;
+    
+    console.log("Formatted with forEach:\n" + resultMessage);
+    console.log("Formatted with map:\n" + resultMessageMap);
+    
     alert(resultMessage);
     alert(resultMessageMap);
 }
