@@ -61,8 +61,7 @@ function Statistic(numbers){
     const average = Math.round((numbers.reduce((sum, num) => sum + num, 0) / numbers.length) * 10) / 10; // Round to 1 decimal place
     const count_odd = numbers.reduce((acc, num) => num % 2 !== 0 ? acc + 1 : acc, 0);
     const count_even = numbers.reduce((acc, num) => num % 2 === 0 ? acc + 1 : acc, 0);
-    // const count_odd = numbers.filter(num => num % 2 !== 0).length;
-    // const count_even = numbers.filter(num => num % 2 === 0).length;
+
 
     return{
         min_value: min_value,
