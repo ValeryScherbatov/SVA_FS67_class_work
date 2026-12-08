@@ -125,9 +125,3 @@ function runSportloto() {
 
 
 runSportloto();
-
-// let sportLotoNumbers = getSportLotoNumbers(count, min, max);
-// console.log("Sport Loto Numbers: " + sportLotoNumbers.join(", "));
-// console.log("Statistics: ", Statistic(sportLotoNumbers));
-// const statistic = Statistic(sportLotoNumbers);
-// formatStatistics(statistic);
