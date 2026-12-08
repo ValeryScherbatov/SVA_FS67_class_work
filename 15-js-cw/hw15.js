@@ -111,10 +111,8 @@ function runSportloto() {
     const formattedMapStatistics = formatStatisticMap(statistic);
     const formattedStatistics = formatStatistic(statistic);
     
-    const numbersList = sportLotoNumbers.join(', ');
-    
-    const resultMessage = `\nSportloto numbers:\n${numbersList}\n\nStatistics:\n${formattedStatistics}`;
-    const resultMessageMap = `\nSportloto numbers:\n${numbersList}\n\nStatistics:\n${formattedMapStatistics}`;
+    const resultMessage = `Sportloto numbers:\n${sportLotoNumbers}\n\nStatistics:\n${formattedStatistics}`;
+    const resultMessageMap = `Sportloto numbers:\n${sportLotoNumbers}\n\nStatistics:\n${formattedMapStatistics}`;
     
     console.log("Formatted with forEach:\n" + resultMessage);
     console.log("Formatted with map:\n" + resultMessageMap);
