@@ -1,4 +1,4 @@
-const count = 7;
+const count = 5;
 const min = 1;
 const max = 36;
 
