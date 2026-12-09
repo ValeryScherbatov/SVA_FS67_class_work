@@ -80,9 +80,7 @@ function formatStatisticMap(statistic) {
     const lines = Object.entries(statistic).map(([key, value]) => {
         return `${key}: ${value}`;
     });
-
-    // 2. join lines with newline character and return the result
-    return lines.join('\n');
+    return lines;
 }
 
 function formatStatistic(statistic) {
