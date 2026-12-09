@@ -42,9 +42,9 @@ function setUniqueRandomNumbersToArray(count, min, max) {
    - return an array of numbers sorted in ascending order
 */
 function getSportLotoNumbers(count, min, max){
-    numbers = setUniqueRandomNumbersToArray(count, min, max);
+    const numbers = setUniqueRandomNumbersToArray(count, min, max);
     // Sort in Ascending order if max>min=true (-1 is remains in the same order), else 1 swap between max and min values
-    numbers.sort((max, min) => max>min ? -1 : 1); 
+    numbers.sort((min, max) => min === max ? 0 : (min < max ? -1 : 1)); 
     return numbers;
 }
 
@@ -56,6 +56,9 @@ function getSportLotoNumbers(count, min, max){
     - count_even: the count of even numbers in the array
 */
 function Statistic(numbers){
+    if(!Array.isArray(numbers) || numbers.length === 0) {
+        throw new Error("Input must be a non-empty array of numbers.");
+    }
     const min_value = Math.min(...numbers);
     const max_value = Math.max(...numbers);
     const average = Math.round((numbers.reduce((sum, num) => sum + num, 0) / numbers.length) * 10) / 10; // Round to 1 decimal place
@@ -76,11 +79,11 @@ function Statistic(numbers){
     - return the formatted string
 */
 function formatStatisticMap(statistic) {
-    // 1. convertin each key-value pair [key, value] in a string
+    // 1. convertinг each key-value pair [key, value] in a string
     const lines = Object.entries(statistic).map(([key, value]) => {
         return `${key}: ${value}`;
     });
-    return lines;
+    return lines.join('\n');
 }
 
 function formatStatistic(statistic) {
